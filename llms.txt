@@ -12,16 +12,21 @@
 - Roofing contractor
 
 ## Guides
-- [local roof repair Houston: A Homeowner’s Planning Guide](https://local-business-guides.github.io/integris-roofing-houston/local-roof-repair-houston/): Plan local roof repair Houston with a practical checklist for access, household preparation, and repair questions in Houston, Texas.
-- [Roofing contractor Houston homeowners can call](https://local-business-guides.github.io/integris-roofing-houston/roofing-contractor-houston/): Roofing contractor Houston guide to comparing estimates, preparing for an inspection and asking useful questions before roofing work in Houston, Texas.
-- [roof repair houston: A Homeowner’s Hiring Checklist](https://local-business-guides.github.io/integris-roofing-houston/roof-repair-houston/): Explore roof repair houston questions and a practical hiring checklist to prepare for a roofing inspection in Houston, Texas.
 - [roof repair in houston: Preparing for a Leak Assessment](https://local-business-guides.github.io/integris-roofing-houston/roof-repair-in-houston/): Learn how to prepare for roof repair in houston, document leak patterns, and ask useful inspection questions for your Houston, Texas, home.
+- [roof repair houston: A Homeowner’s Hiring Checklist](https://local-business-guides.github.io/integris-roofing-houston/roof-repair-houston/): Explore roof repair houston questions and a practical hiring checklist to prepare for a roofing inspection in Houston, Texas.
 - [Choosing the best roof repair Houston Has to Offer](https://local-business-guides.github.io/integris-roofing-houston/best-roof-repair-houston/): Compare best roof repair Houston options with practical questions about estimates, materials, and repair plans for your Houston, Texas home.
+- [local roof repair Houston: A Homeowner’s Planning Guide](https://local-business-guides.github.io/integris-roofing-houston/local-roof-repair-houston/): Plan local roof repair Houston with a practical checklist for access, household preparation, and repair questions in Houston, Texas.
 - [Finding the best roof repair in houston for Your Home](https://local-business-guides.github.io/integris-roofing-houston/best-roof-repair-in-houston/): Compare best roof repair in houston options using scope, material, and payment questions for a more informed decision in Houston, Texas.
 - [Roof repair near me: A Houston homeowner’s checklist](https://local-business-guides.github.io/integris-roofing-houston/roof-repair-near-me/): Looking for roof repair near me? Learn what to document and ask before arranging a roof repair inspection in Houston.
 - [How to evaluate top rated roof repair Houston](https://local-business-guides.github.io/integris-roofing-houston/top-rated-roof-repair-houston/): Explore top rated roof repair Houston with a checklist for reviewing estimates, repair scope, and contractor communication in Houston.
 - [Choosing top rated roof repair in houston](https://local-business-guides.github.io/integris-roofing-houston/top-rated-roof-repair-in-houston/): Compare top rated roof repair in houston with practical questions about inspections, repair plans, and contractor communication in Houston.
 - [Planning affordable roof repair Houston](https://local-business-guides.github.io/integris-roofing-houston/affordable-roof-repair-houston/): Plan affordable roof repair Houston with a guide to estimate details, necessary work, and budget questions for homeowners in Houston.
+- [Roofing contractor Houston homeowners can call](https://local-business-guides.github.io/integris-roofing-houston/roofing-contractor-houston/): Roofing contractor Houston guide to comparing estimates, preparing for an inspection and asking useful questions before roofing work in Houston, Texas.
+- [How Much Does Roof Leak Repair Cost in Houston?](https://local-business-guides.github.io/integris-roofing-houston/how-much-does-roof-leak-repair-cost-in-houston/): If you are asking, "how much does roof leak repair cost in houston?" there is no single price that fits every leak.
+- [Metal Roof Repair in Houston for Homeowners](https://local-business-guides.github.io/integris-roofing-houston/metal-roof-repair-in-houston-for-homeowners/): For homeowners looking for metal roof repair in Houston, the right fix depends on where water is getting in and what has failed, such as a panel, fastener
+- [What Should I Ask a Roofer Before Hiring in Houston?](https://local-business-guides.github.io/integris-roofing-houston/what-should-i-ask-a-roofer-before-hiring-in-houston/): If you are asking, "what should i ask a roofer before hiring in houston?" start with questions about insurance, the written scope, who will do the work
+- [Emergency Roof Leak Repair in Houston](https://local-business-guides.github.io/integris-roofing-houston/emergency-roof-leak-repair-in-houston/): For emergency roof leak repair in Houston, start by moving people and belongings away from the water, then call a roofing professional to inspect the source a
+- [How Much Does Hail Damage Roof Repair Cost in Houston?](https://local-business-guides.github.io/integris-roofing-houston/how-much-does-hail-damage-roof-repair-cost-in-houston/): If you're asking "how much does hail damage roof repair cost in houston?" there isn't one dependable price for every home, because the cost depends on the roo
 - [A Homeowner's Guide to houston roof repair](https://local-business-guides.github.io/integris-roofing-houston/houston-roof-repair/): Prepare for houston roof repair with a symptom checklist and practical inspection questions for your home in Houston, Texas.
 
 ## Newsroom
@@ -42,4 +47,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/integris-roofing-houston/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/integris-roofing-houston/news/rss.xml)
-- [Main resource site](https://integris-roofing-houston.warmape5.chatgpt.site)
+- [Main resource site](https://integris-roofing-houston.localwebsites.chatgpt.site)
